@@ -20,3 +20,11 @@ The enemies are really in control here, as they have been roaming around the are
 
 **What here is not what it appears to be?**
 There may be hidden areas that you think will be safe, but you will be wrong. Not everything is what it seems like, as you can find both valuable pickups and enemies in places where you do not expect.
+
+A screenshot of my custom WAD open in TexMex is down below.
+
+![2022-11-01 (4)](https://user-images.githubusercontent.com/93947261/199376594-e7380c0b-b8fb-47e3-a0f1-826d662f885e.png)
+
+A screenshot of some key textures that helped me decide on my theme are down below.
+
+![2022-11-01 (5)](https://user-images.githubusercontent.com/93947261/199377175-7d810193-5219-49a3-b922-ad9b52446dea.png)
