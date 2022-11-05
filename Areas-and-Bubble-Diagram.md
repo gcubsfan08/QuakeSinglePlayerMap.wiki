@@ -5,7 +5,7 @@ I had came up with areas to match the theme of my map, and each area has it's ow
 ![image](https://user-images.githubusercontent.com/93947261/200135312-a81d8f89-854b-431b-b959-17519c26b6d8.png)
 
 https://www.pexels.com/photo/photo-of-alleyway-3048516/
-### Gameplay: Encounter Swarmer as well as a pickup can be found here.
+### Gameplay: Introduces Swarmer; two encounters at different times in alley; well as a pickup can be found here.
 
 # Pizza shop
 ## Narrative: Spot with weapon pickups in the back near the kitchen.
@@ -47,4 +47,4 @@ https://www.istockphoto.com/photo/industrial-urban-street-city-night-scene-with-
 ![image](https://user-images.githubusercontent.com/93947261/200135198-5429885b-1b66-4590-a43b-221b39ca8ed4.png)
 
 https://www.accudock.com/blog/residential-floating-dock-winter/
-### Gameplay: Introduces Melee; one Melee and three Zombies found here; Zombies can be found in water as well as pickups.
+### Gameplay: Introduces Melee; one Melee and three Zombies found here; Zombies can be found in water as well as pickups; one Ranged enemy wanders about noticing you and attacks.
