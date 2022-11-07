@@ -69,3 +69,9 @@ Bio suit can be found and used here to search for rare items or encounter zombie
 https://www.accudock.com/blog/residential-floating-dock-winter/
 ### Gameplay:
 Introduces Melee and Zombies; one Melee and three Zombies found here; Zombies can be found in water as well as pickups; one Ranged enemy wanders about noticing you and attacks.
+
+# Bubble Diagram
+
+I had made a bubble diagram to help get an understanding of how these areas interconnect and for just the overall flow of my map.
+
+![2022-11-06](https://user-images.githubusercontent.com/93947261/200206136-798a3cd4-3f47-4d84-a7d8-fc7fcd225414.png)
