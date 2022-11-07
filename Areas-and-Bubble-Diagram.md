@@ -47,7 +47,7 @@ Introduces Heavy; one encounter with Heavy and two with Melee.
 ## Narrative: 
 Shelter for many of the nearby residents whom may be alive, dead, or un-dead.
 ### Gameplay: 
-Introduces Zombies; six combat encounters; pickups and two Melee enemies found here.
+Has Zombies; six combat encounters; pickups and two Melee enemies found here.
 
 # Abandoned street
 ## Narrative: 
@@ -68,4 +68,4 @@ Bio suit can be found and used here to search for rare items or encounter zombie
 
 https://www.accudock.com/blog/residential-floating-dock-winter/
 ### Gameplay:
-Introduces Melee; one Melee and three Zombies found here; Zombies can be found in water as well as pickups; one Ranged enemy wanders about noticing you and attacks.
+Introduces Melee and Zombies; one Melee and three Zombies found here; Zombies can be found in water as well as pickups; one Ranged enemy wanders about noticing you and attacks.
