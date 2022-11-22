@@ -1,3 +1,7 @@
+In this page, I have some data about the intended scale of the architecture in my Quake Single Player Level. In a playable practice level, I tested specific enemies, groups of enemies, cover, height, length, and width of rooms, paths, and doorways as well as ramps and player jumps.
+
+Key player character metrics as well as level metrics are found listed here below: 
+
 **Narrowest Quake path:** 80 Quake Units
 
 **Standard path width:** 176 Quake Units
@@ -14,12 +18,26 @@
 
 **Stair step height:** 16 Quake Units
 
-**How steep of a walkable ramp do you want to use?**
+**Walkable ramp steepness angle:** 45 Degrees
 
-**How tall are ceilings in a basic hallway / room?**
+**Ceilings in a basic hallway / room height:** 112 Quake Units
 
-**How tall are ceilings in a confined hallway / small room?**
+**Ceilings in a confined hallway / small room height:** 80 Quake Units
 
-**How long is a short hallway / small room?**
+**Short hallway / small room length:** 224 Quake Units
 
-**How long is a long hallway / big room?**
+**Long hallway / big room length:** 432 Quake Units
+
+Some engaging screenshots and visuals from my practice playable metrics level can be found here:
+
+![2022-11-22](https://user-images.githubusercontent.com/93947261/203376358-f305f851-cb20-4f21-bf2c-8657fe9e4b53.png)
+
+![2022-11-22 (1)](https://user-images.githubusercontent.com/93947261/203376365-82711cfb-327b-47e3-9cf3-e845280ee381.png)
+
+![2022-11-22 (2)](https://user-images.githubusercontent.com/93947261/203376368-01cef4a2-c373-4fef-adce-2cc671b8818d.png)
+
+![2022-11-22 (3)](https://user-images.githubusercontent.com/93947261/203376370-b9d0a6ea-7f17-40c9-8663-a27ad449a9a8.png)
+
+![2022-11-22 (4)](https://user-images.githubusercontent.com/93947261/203376371-7be5877d-62e6-4d24-9f22-a80d661b3f12.png)
+
+![2022-11-22 (5)](https://user-images.githubusercontent.com/93947261/203376372-489a0784-c8eb-42be-9af7-8314f26a931f.png)
