@@ -4,4 +4,6 @@ For the textures, I had used prototype wads for certain components of my Greybox
 
 Initially, I was going to have 8 different areas for the player. But after receiving feedback and thinking about it some more, I realized that just having about 4 or 5 great areas based on the best ideas involved would create a better map and a more fun experience for the player.
 
-[![[YouTube thumbnail](https://youtu.be/7IhfMp4lYNI)](https://yt-embed.herokuapp.com/embed?v=7IhfMp4lYNI)]
+A link to my YouTube video of a narrated walkthrough of my Greybox is down below.
+
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=7IhfMp4lYNI)](https://youtu.be/7IhfMp4lYNI)
