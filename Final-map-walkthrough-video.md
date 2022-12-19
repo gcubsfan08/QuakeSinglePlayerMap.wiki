@@ -1,0 +1,1 @@
+I have finished the map and that the latest release can be found in the [releases Links to an external site.](https://github.com/dantogno/quake-map/releases)section of your GitHub repository.
